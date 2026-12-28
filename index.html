@@ -18,9 +18,9 @@ a{color:inherit;text-decoration:none}
 .shade{position:fixed;inset:0;height:100vh;height:100lvh;z-index:-1;background:rgba(0,0,0,.07)}
 svg{display:block;fill:none;stroke:currentColor;stroke-width:2}
 svg .f{fill:currentColor;stroke:none}
-h1{margin:0;font-size:20px;font-weight:400;line-height:44px}
+h1{margin:0;font-size:20px;font-weight:900;line-height:44px}
 header{padding-top:22px}
-#mus{position:fixed;top:22px;right:30px;z-index:2;font-size:20px;line-height:44px}
+#mus{position:fixed;top:22px;right:30px;z-index:2;font-size:20px;font-weight:900;line-height:44px}
 #mus[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 #snd{position:fixed;top:22px;right:108px;z-index:2;width:44px;height:44px;padding:7px;border:0;background:none;color:#fff;cursor:pointer}
 #snd .w{visibility:hidden}
@@ -43,7 +43,8 @@ p.two{max-width:250px}
 footer{padding:0 18px 24px}
 :focus-visible{outline:3px solid #fff;outline-offset:4px}
 @media (max-width:760px){
-  header{position:sticky;top:0;z-index:2;background:#000;padding:env(safe-area-inset-top) 0 0}
+  header{position:relative;padding:calc(8px + env(safe-area-inset-top)) 0 0}
+  h1,#mus{font-size:23px}
   h1{line-height:56px}
   #mus{position:absolute;top:auto;bottom:0;right:18px;line-height:56px}
   #snd{position:absolute;top:auto;bottom:6px;left:10px;right:auto}
@@ -54,7 +55,7 @@ footer{padding:0 18px 24px}
   section{width:100%;max-width:480px;min-width:0}
   section+section{margin-top:17vh}
   h2{font-size:32px}
-  footer{background:#000;padding:16px 18px calc(16px + env(safe-area-inset-bottom));font-size:16px}
+  footer{padding:16px 18px calc(16px + env(safe-area-inset-bottom));font-size:16px}
 }
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="fd90e190-fe4a-4880-a60c-8755b29d8541" data-domains="alontayar.com" data-exclude-hash="true" data-exclude-search="true"></script>
